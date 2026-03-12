@@ -1,0 +1,197 @@
+================================================================================
+                    FICHE DESCRIPTIVE - COIVOIT
+                   Application de Covoiturage - ECoride
+================================================================================
+
+DATE DE CREATION : 12 mars 2026
+
+================================================================================
+1. DESCRIPTION DU PROJET
+================================================================================
+
+Coivoit est une application web simple pour gérer des trajets de covoiturage.
+Elle permet aux utilisateurs de consulter et d'ajouter des trajets avec leur
+destination et prix.
+
+
+================================================================================
+2. FONCTIONNALITES
+================================================================================
+
+✓ Afficher les trajets : Liste dynamique des trajets disponibles
+✓ Ajouter un trajet : Interface pour créer un nouveau trajet
+✓ API REST : Endpoints GET et POST pour gérer les trajets
+✓ Interface simple : Page HTML avec formulaire et liste
+
+
+================================================================================
+3. STRUCTURE DU PROJET
+================================================================================
+
+Coivoit-app/
+├── server.js           → Serveur Express (Node.js)
+├── package.json        → Dépendances du projet
+├── public/
+│   ├── index.html      → Page principale
+│   ├── script.js       → Logique JavaScript
+│   └── style.css       → Styles CSS
+
+
+================================================================================
+4. TECHNOLOGIES UTILISEES
+================================================================================
+
+Backend  : Node.js + Express.js
+Frontend : HTML5 + CSS3 + JavaScript (Vanilla)
+API      : REST avec JSON
+Port     : 3000
+
+
+================================================================================
+5. STRUCTURE DES DONNEES
+================================================================================
+
+Chaque trajet contient :
+  - ville  : Destination du trajet (texte)
+  - prix   : Prix du trajet en euros (nombre)
+  - date   : Date du trajet (optionnel)
+
+Exemple :
+{
+  "ville": "Paris",
+  "prix": 25,
+  "date": "2026-03-12"
+}
+
+
+================================================================================
+6. COMMENT LANCER L'APPLICATION
+================================================================================
+
+ETAPE 1 - Installation des dépendances :
+  $ npm install
+
+ETAPE 2 - Démarrer le serveur :
+  $ npm start
+
+ETAPE 3 - Accéder à l'application :
+  Ouvrir le navigateur et aller à : http://localhost:3000
+
+
+================================================================================
+7. ENDPOINTS API
+================================================================================
+
+ENDPOINT 1 - GET /trajets
+─────────────────────────
+Récupère la liste de tous les trajets
+
+Réponse exemple :
+[
+  { ville: "Paris", prix: 25, date: "2026-03-12" },
+  { ville: "Lyon", prix: 40, date: "2026-03-13" }
+]
+
+
+ENDPOINT 2 - POST /trajets
+──────────────────────────
+Ajoute un nouveau trajet
+
+Données envoyées :
+{ ville: "Marseille", prix: 50, date: "2026-03-15" }
+
+Réponse :
+{ ville: "Marseille", prix: 50, date: "2026-03-15" }
+
+
+================================================================================
+8. BUGS CORRIGES
+================================================================================
+
+✓ Parenthèse manquante : Backtick fermant dans le template literal (ligne 12)
+✓ Package.json vide : Fichier de configuration créé avec les dépendances
+
+
+================================================================================
+9. EXPLICATION SIMPLE DU CODE
+================================================================================
+
+SERVER.JS (Serveur) :
+─────────────────────
+- Crée un serveur avec Express
+- GET /trajets → Renvoie la liste des trajets
+- POST /trajets → Ajoute un trajet à la liste
+- Écoute sur le port 3000
+
+
+INDEX.HTML (Page) :
+───────────────────
+- Formulaire pour entrer une ville et un prix
+- Bouton "Ajouter un trajet"
+- Zone pour afficher la liste des trajets
+
+
+SCRIPT.JS (Logique) :
+─────────────────────
+- chargerTrajets() : Récupère les trajets du serveur et les affiche
+- ajouterTrajet() : Envoie un nouveau trajet au serveur
+- Au démarrage, les trajets sont chargés automatiquement
+
+
+STYLE.CSS (Design) :
+────────────────────
+- Texte centré
+- Bouton vert
+- Marges et espacements
+
+
+================================================================================
+10. FLUX DE L'APPLICATION
+================================================================================
+
+AU DEMARRAGE :
+  1. La page index.html s'ouvre
+  2. script.js appelle la fonction chargerTrajets()
+  3. Une requête GET est envoyée au serveur (/trajets)
+  4. Les trajets reçus s'affichent dans la liste
+
+
+QUAND L'UTILISATEUR AJOUTE UN TRAJET :
+  1. L'utilisateur rentre une ville et un prix
+  2. Clique sur le bouton "Ajouter un trajet"
+  3. La fonction ajouterTrajet() est appelée
+  4. Une requête POST est envoyée au serveur (/trajets)
+  5. Le serveur ajoute le trajet à sa liste
+  6. chargerTrajets() est appelée pour rafraîchir
+  7. La nouvelle liste s'affiche
+
+
+================================================================================
+11. AMELIORATIONS POSSIBLES
+================================================================================
+
+[ ] Base de données persistante (MongoDB, PostgreSQL)
+[ ] Authentification utilisateur
+[ ] Filtrage et recherche de trajets
+[ ] Suppression de trajets
+[ ] Validation des données
+[ ] Interface responsive avancée
+[ ] Gestion des erreurs améliorée
+[ ] Photos des trajets
+[ ] Commentaires et avis des utilisateurs
+
+
+================================================================================
+12. NOTES IMPORTANTES
+================================================================================
+
+- Le serveur tourne sur le port 3000
+- Les trajets sont stockés en mémoire (perdus au redémarrage)
+- La liste des trajets se réinitialise quand on redémarre le serveur
+- L'interface charge les trajets automatiquement au chargement
+- Aucune base de données n'est utilisée actuellement
+
+
+================================================================================
+FIN DE LA FICHE DESCRIPTIVE
+================================================================================

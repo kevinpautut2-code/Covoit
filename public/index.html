@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<!-- Déclaration que c'est un document HTML -->
+<html lang="fr">
+<!-- langue de la page = français -->
+<head>
+    <!-- Section de configuration de la page -->
+    
+    <!-- Encoding UTF-8 = support de tous les caractères (accents, etc.) -->
+    <meta charset="UTF-8">
+    
+    <!-- Titre de la page (s'affiche dans l'onglet du navigateur) -->
+    <title>Coivoit</title>
+    
+    <!-- Importe le fichier CSS pour la mise en forme -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Contenu visible de la page -->
+    
+    <!-- Titre principal -->
+    <h1>Coivoit</h1>
+    
+    <!-- Texte de bienvenue -->
+    <p>Bienvenue sur Coivoit!</p>
+    
+    <!-- ====== FORMULAIRE POUR AJOUTER UN TRAJET ====== -->
+    
+    <!-- Champ pour entrer la ville -->
+    <!-- id="ville" = identifiant unique pour le récupérer en JavaScript -->
+    <!-- placeholder="ville" = texte gris d'aide dans le champ -->
+    <input id="ville" placeholder="ville">
+    
+    <!-- Champ pour entrer le prix -->
+    <input id="prix" placeholder="prix">
+    
+    <!-- Bouton pour ajouter le trajet -->
+    <!-- onclick="ajouterTrajet()" = appelle la fonction ajouterTrajet() au clic -->
+    <button onclick="ajouterTrajet()">Ajouter un trajet</button>
+
+    <!-- ====== ZONE D'AFFICHAGE DES TRAJETS ====== -->
+    
+    <!-- Sous-titre -->
+    <h2>Trajets</h2>
+    
+    <!-- Liste vide au démarrage -->
+    <!-- id="liste" = identifiant pour remplir cette liste depuis JavaScript -->
+    <!-- Les trajets s'ajouteront ici comme éléments <li> -->
+    <ul id="liste"></ul>
+    
+    <!-- ====== CHARGEMENT DU JAVASCRIPT ====== -->
+    
+    <!-- Importe le fichier JavaScript (script.js) -->
+    <!-- Ce fichier gère la logique : charger et ajouter des trajets -->
+    <script src="script.js"></script>
+
+</body>
+</html>

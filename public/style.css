@@ -1,0 +1,39 @@
+/* ========================================================================== */
+/* STYLE CSS - Mise en forme de l'application Coivoit */
+/* ========================================================================== */
+
+/* Style de tout le corps de la page */
+body{
+    /* Police Arial (classique et lisible) */
+    font-family:arial;
+    
+    /* Texte centré au milieu de la page */
+    text-align: center;
+    
+    /* Marge du haut de 50 pixels (espace vide en haut) */
+    margin-top: 50px;
+}
+
+/* Style des champs <input> (ville et prix) */
+input{
+    /* Espacement à l'intérieur du champ (padding = rembourrage interne) */
+    padding:10px;
+    
+    /* Espacement autour du champ (margin = espace externe) */
+    margin:5px;
+}
+
+/* Style du bouton "Ajouter un trajet" */
+button{
+    /* Espacement interne : 10px haut/bas, 20px gauche/droite */
+    padding:10px 20px;
+    
+    /* Couleur de fond du bouton (vert) */
+    background-color:green;
+    
+    /* Couleur du texte (blanc) */
+    color:white;
+    
+    /* Pas de bordure autour du bouton */
+    border:none;
+}
